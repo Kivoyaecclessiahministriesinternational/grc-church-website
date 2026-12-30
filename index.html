@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Godfirst Revival Chapel | Raising a Generation of Faith, Purpose and Revival</title>
-  <meta name="description" content="Godfirst Revival Chapel (GRC Chapel) under the leadership of Bishop Steve Kivoya. Raising a Generation of Faith, Purpose and Revival." />
+  <meta name="description" content="Godfirst Revival Chapel (GRC Chapel) under the leadership of Bishop Steve Kivoya. Located in Dandora Phase 1, along Canaan Road, adjacent to PEFA All Nations Cathedral, Nairobi." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -377,7 +377,7 @@
 
     .quote { font-style: italic; margin-bottom: 0.75rem; }
 
-    /* Contact & Giving */
+    /* Contact, Giving & Google Map */
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
 
     .giving-card, .contact-form {
@@ -397,6 +397,7 @@
       padding: 0.9rem 1.1rem;
       border-radius: 8px;
       margin-top: 1rem;
+      gap: 1rem;
     }
 
     .giving-label { display: block; font-size: 0.75rem; color: #cbd5e1; }
@@ -410,12 +411,46 @@
       border-radius: 6px;
       font-weight: 700;
       cursor: pointer;
+      flex-shrink: 0;
     }
 
     .copy-btn.copied { background: #22c55e; color: var(--white); }
 
     .location-box { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid rgba(255, 255, 255, 0.15); }
-    .location-box h4 { color: var(--gold-400); margin-bottom: 0.4rem; }
+    .location-box h4 { color: var(--gold-400); margin-bottom: 0.5rem; }
+    .location-box p { margin-bottom: 0.35rem; font-size: 0.95rem; }
+
+    .whatsapp-direct-link {
+      color: var(--gold-400);
+      text-decoration: underline;
+    }
+
+    .map-wrapper {
+      margin-top: 2rem;
+      background: var(--navy-800);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: var(--radius);
+      padding: 1rem;
+    }
+
+    .map-wrapper h4 {
+      color: var(--gold-400);
+      margin-bottom: 0.75rem;
+      text-align: center;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 360px;
+      border: 0;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .map-actions {
+      text-align: center;
+      margin-top: 1rem;
+    }
 
     .form-group { margin-bottom: 1rem; }
     .form-group label { display: block; font-size: 0.85rem; color: #e2e8f0; margin-bottom: 0.35rem; }
@@ -505,7 +540,7 @@
         <p class="hero-kicker">Welcome to Godfirst Revival Chapel</p>
         <h1>Raising a Generation of Faith, Purpose and Revival.</h1>
         <p class="hero-lead">
-          Under the visionary leadership of <strong>Bishop Steve Kivoya</strong>, we are a Christ-centered church committed to sound biblical teaching, fervent prayer, and transforming communities.
+          Under the visionary leadership of <strong>Bishop Steve Kivoya</strong>, we are a Christ-centered church in Dandora Phase 1, Nairobi committed to sound biblical teaching, fervent prayer, and transforming communities.
         </p>
         <div class="hero-actions">
           <a href="#services" class="btn btn-gold">Join Us This Sunday</a>
@@ -749,7 +784,7 @@
       </div>
     </section>
 
-    <!-- 10. Contact & Giving -->
+    <!-- 10. Contact, Giving & Google Map -->
     <section id="contact" class="section section-navy">
       <div class="container">
         <div class="section-header light">
@@ -757,28 +792,33 @@
           <h2>Contact & Giving</h2>
           <p>Reach out for prayer, inquiries, or partner with us in advancing the Gospel.</p>
         </div>
+
         <div class="contact-grid">
           <div class="giving-card">
             <h3>Tithes, Offerings & Partnership</h3>
             <p>Your generosity fuels missions, community outreach, and the work of God at Godfirst Revival Chapel.</p>
+
             <div class="giving-item">
               <div>
-                <span class="giving-label">M-Pesa Paybill</span>
-                <strong class="giving-value">000000</strong>
+                <span class="giving-label">Sendwave / Remit / Remitly</span>
+                <strong class="giving-value">254713204464</strong>
               </div>
-              <button class="copy-btn" data-copy="000000">Copy</button>
+              <button class="copy-btn" data-copy="254713204464">Copy</button>
             </div>
+
             <div class="giving-item">
               <div>
-                <span class="giving-label">Account Name</span>
-                <strong class="giving-value">OFFERING / TITHE</strong>
+                <span class="giving-label">WhatsApp / Call</span>
+                <strong class="giving-value">+254713204464</strong>
               </div>
-              <button class="copy-btn" data-copy="OFFERING">Copy</button>
+              <button class="copy-btn" data-copy="+254713204464">Copy</button>
             </div>
+
             <div class="location-box">
-              <h4>Church Location & Hours</h4>
-              <p>GRC Chapel Main Sanctuary</p>
-              <p><strong>WhatsApp / Call:</strong> +254 700 000 000</p>
+              <h4>Church Location & Address</h4>
+              <p><strong>Location:</strong> Dandora Phase 1, Along Canaan Road, Adjacent to PEFA All Nations Cathedral</p>
+              <p><strong>Postal Address:</strong> P.O. Box 1539 - 00100, Nairobi, Kenya</p>
+              <p><strong>WhatsApp / Call:</strong> <a class="whatsapp-direct-link" href="https://wa.me/254713204464" target="_blank" rel="noopener">+254 713 204 464</a></p>
             </div>
           </div>
 
@@ -800,6 +840,24 @@
             <p id="form-feedback" class="form-feedback"></p>
           </form>
         </div>
+
+        <!-- Google Map Embed -->
+        <div class="map-wrapper">
+          <h4>Find Us on Google Maps — Dandora Phase 1, Along Canaan Road</h4>
+          <iframe
+            class="map-frame"
+            title="Godfirst Revival Chapel Location Map"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=PEFA%20All%20Nations%20Cathedral%20Canaan%20Road%20Dandora%20Phase%201%20Nairobi%20Kenya&t=&z=16&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+          <div class="map-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=PEFA+All+Nations+Cathedral+Canaan+Road+Dandora+Phase+1+Nairobi+Kenya" target="_blank" rel="noopener" class="btn btn-gold">
+              Open Directions in Google Maps
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -808,13 +866,19 @@
     <div class="container footer-content">
       <div>
         <strong class="footer-brand">Godfirst Revival Chapel</strong>
-        <p>Raising a Generation of Faith, Purpose and Revival.</p>
+        <p>Dandora Phase 1, Along Canaan Road • P.O. Box 1539 - 00100, Nairobi, Kenya</p>
       </div>
       <p>&copy; <span id="current-year">2026</span> Godfirst Revival Chapel. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
+    const churchConfig = {
+      whatsappNumber: "254713204464",
+      locationText: "Dandora Phase 1, Along Canaan Road, Adjacent to PEFA All Nations Cathedral",
+      postalAddress: "P.O. Box 1539 - 00100, Nairobi, Kenya"
+    };
+
     const departmentsData = [
       { id: 1, name: "Pastoral and Discipleship Ministry", category: "leadership", leader: "Bishop Steve Kivoya & Pastoral Team", description: "Spiritual oversight, new believers' classes, cell groups, and holistic discipleship." },
       { id: 2, name: "Evangelism and Missions", category: "outreach", leader: "Missions Director", description: "Crusades, door-to-door soul winning, church planting, and regional mission trips." },
@@ -833,9 +897,9 @@
     ];
 
     const eventsData = [
-      { title: "Annual Revival Conference", date: "Coming Soon", time: "9:00 AM - 5:00 PM", location: "GRC Main Sanctuary", type: "conference", description: "A week of intense worship, prophetic teaching, and fresh outpouring." },
-      { title: "Harvestime Bible College Intake", date: "Quarterly Enrollment", time: "Saturdays, 8:30 AM", location: "Bible College Wing", type: "training", description: "Enroll now for Certificate and Diploma classes in Theology and Discipleship." },
-      { title: "Community Evangelism Crusade", date: "Monthly Outreach", time: "2:00 PM - 6:00 PM", location: "Town Centre Grounds", type: "outreach", description: "Open-air gospel crusade, healing prayers, and community support distribution." }
+      { title: "Annual Revival Conference", date: "Coming Soon", time: "9:00 AM - 5:00 PM", location: "GRC Main Sanctuary, Dandora Phase 1", type: "conference", description: "A week of intense worship, prophetic teaching, and fresh outpouring." },
+      { title: "Harvestime Bible College Intake", date: "Quarterly Enrollment", time: "Saturdays, 8:30 AM", location: "Bible College Wing, Dandora Phase 1", type: "training", description: "Enroll now for Certificate and Diploma classes in Theology and Discipleship." },
+      { title: "Community Evangelism Crusade", date: "Monthly Outreach", time: "2:00 PM - 6:00 PM", location: "Dandora Phase 1 Grounds", type: "outreach", description: "Open-air gospel crusade, healing prayers, and community support distribution." }
     ];
 
     document.addEventListener("DOMContentLoaded", () => {
@@ -931,7 +995,7 @@
           const message = document.getElementById("contact-message").value.trim();
           const feedback = document.getElementById("form-feedback");
           const text = encodeURIComponent(`Greetings GRC Chapel,\n\n*Name:* ${name}\n*Subject:* ${subject || "General Inquiry"}\n*Message:* ${message}`);
-          window.open(`https://wa.me/254700000000?text=${text}`, "_blank");
+          window.open(`https://wa.me/${churchConfig.whatsappNumber}?text=${text}`, "_blank");
           if (feedback) {
             feedback.textContent = "Opening WhatsApp to send your message...";
             feedback.className = "form-feedback success";
